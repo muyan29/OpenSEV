@@ -1,0 +1,8 @@
+#ifndef CORE_H
+#define CORE_H
+#define MAX_NUM_CORES_PER_CCX 8
+#define MAX_NUM_CORES_PER_CCD 8
+#define MAX_NUM_CORES_PER_CCD_RSDN 16
+#define MAX_NUM_CCXS_PER_CCD 1
+#define MAX_NUM_CCXS_PER_CCD_RSDN 2
+#endif

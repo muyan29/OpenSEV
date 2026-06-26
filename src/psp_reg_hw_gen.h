@@ -1,0 +1,5 @@
+#ifndef PSP_REG_HW_GEN_H
+#define PSP_REG_HW_GEN_H
+#define mmCPUID_FAMILY_MODEL_STEPPING 0x0005a86cu
+#define mmUMCCH_BaseAddrCS0 0x00050000u
+#endif
